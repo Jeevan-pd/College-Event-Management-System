@@ -1,0 +1,40 @@
+.header {
+  margin-bottom: 12px;
+}
+
+.h2 {
+  margin: 0;
+}
+
+.p {
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+
+.tableWrap {
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.empty,
+.loading {
+  padding: 12px;
+  color: var(--muted);
+}
+

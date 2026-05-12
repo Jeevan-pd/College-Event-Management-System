@@ -1,0 +1,45 @@
+.sidebar {
+  width: 260px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 12px;
+  height: fit-content;
+  position: sticky;
+  top: 64px;
+}
+
+.title {
+  font-weight: 700;
+  color: var(--text);
+  margin: 4px 6px 10px;
+}
+
+.link {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--muted);
+  border: 1px solid transparent;
+}
+
+.link:hover {
+  background: var(--surface2);
+  color: var(--text);
+}
+
+.active {
+  background: rgba(124, 58, 237, 0.18);
+  border-color: rgba(124, 58, 237, 0.35);
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 100%;
+    position: static;
+  }
+}
+

@@ -1,0 +1,36 @@
+.app {
+  min-height: 100vh;
+}
+
+.body {
+  display: flex;
+  width: min(1200px, calc(100% - 28px));
+  margin: 0 auto;
+  gap: 14px;
+  padding: 14px 0 22px;
+}
+
+.main {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 16px;
+}
+
+.mainWithSidebar {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 16px;
+}
+
+@media (max-width: 900px) {
+  .body {
+    flex-direction: column;
+  }
+}
+
